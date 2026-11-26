@@ -1,0 +1,124 @@
+Q1. Which keyword is used to define a function in Python?
+ans:c. def
+
+Q2. What is the output?
+#x = 10
+#y = 5
+#print(x + y)
+ans:A. 15
+
+Q3. Which of the following is a valid Python list?
+ans:b.[10, 20, 30]
+
+Q4. What does input() do in Python?
+ans:B. Takes input from the user
+
+Q5. What will be the output?
+#x = 10
+#if x > 5:
+ #   print("Hello")
+#else:
+ #   print("World")
+ans: a.Hello
+
+Q6. What is the first index of a Python list?
+#numbers = [10, 20, 30]
+ans:a.0
+
+Q7. What will this code print?
+#for i in range(3):
+   # print(i)
+ans:b.0
+      1
+      2
+
+Q8. Which operator is used to calculate the remainder?
+ans:c.%
+
+Q9. What will be the output?
+#name = "Python"
+#print(len(name))
+ans:b. 6
+
+Q10. Which data type is used to store True or False?
+ans: c. bool
+
+
+Q11. What will be the output?
+#numbers = [10, 20, 30, 40]
+#print(numbers[-1])
+ans:d. 40
+
+
+Q12. What will this code print?
+#total = 0
+#for i in range(1, 6):
+ #   if i % 2 == 0:
+  #      total += i
+#print(total)
+ans:a. 6
+
+Q13. What will be the output?
+#def add(a, b=10):
+ #   return a + b
+#print(add(5))
+ans:c. 15
+
+Q14. What is printed by the following code?
+#numbers = [10, 20, 30]
+#numbers.append(40)
+#numbers.remove(20)
+#print(numbers)
+ans:b. [10, 30, 40]
+
+
+Q15. What will happen when this code runs?
+#numbers = [10, 20, 30]
+#print(numbers[3])
+ans:d.Raise indexError
+
+Q16. What will be the output?
+#x = 10
+#def test():
+    #x = 20
+    #print(x)
+#test()
+#print(x)
+
+Q17. What will this code print?
+#numbers = [1, 2, 3, 4, 5]
+#result = [x * 2 for x in numbers if x % 2 != 0]
+#print(result)
+ans:c. [2, 6, 10]
+
+Q18. What is the output?
+def calculate(a, b):
+    a = a + 10
+    b = b + 20
+    return a, b
+x = 5
+y = 10
+x, y = calculate(x, y)
+print(x, y)
+ans:b. 15 30
+
+Q19. What will be printed?
+numbers = [1, 2, 3]
+for i in range(len(numbers)):
+    numbers[i] *= 2
+print(numbers)
+ans:b. [2, 4, 6]
+
+Q20. What is the output of the following code?
+x = 10
+
+def modify(value):
+    value += 5
+    return value
+
+result = modify(x)
+
+print(x)
+print(result)
+ans:b. 10
+       15
