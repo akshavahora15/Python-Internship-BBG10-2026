@@ -16,7 +16,7 @@ Report missing books, page errors, and price parsing problems.
 
 Other feathers:
 price history graph in csv
-discount message in pecentage
+discount message in percentage
 auto scheduler
 daily stock check
 
