@@ -30,6 +30,3 @@ REFERENCES:
 
 - Website - How to Build a Price Tracker With Python.
     https://oxylabs.io/blog/how-to-build-a-price-tracker-with-python
-
-- Practice Website - Books to Scrape.
-    https://books.toscrape.com
