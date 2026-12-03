@@ -1,8 +1,8 @@
 BOOK PRICE WATCH
-Student and project:
-Student: Vohra Aksha yasinbhai
-Enrollment id: 2404350333
-Project type: Python data automation
+- Student and project:
+- Student: Vohra Aksha yasinbhai
+- Enrollment id: 2404350333
+- Project type: Python data automation
 
 Purpose and expected result:
 BookPrice Watch checks book prices on the educational site books.toscrape.com, saves a dated record to CSV, and alerts the user when a selected book's price falls below a target. The first run establishes the current price; later runs compare new prices with that saved history.
