@@ -1,0 +1,6 @@
+Client vs Server:
+A Client is the one that sends a request, like your browser or phone. A Server is the one that receives the request and sends back the data, like Google's computer where the website is stored.
+
+
+What does HTTP GET do?
+GET is used to request / fetch data from the server. It does not change anything on the server, it only gets data. For example, when you open google.com, your browser sends a GET request and the server sends back the webpage.
