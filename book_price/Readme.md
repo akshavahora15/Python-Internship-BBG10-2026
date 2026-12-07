@@ -21,11 +21,11 @@ Other feathers:
 - daily stock check
 
  - BookPriceWatch/
-├── book_price_watch.py
-├── config.json
-├── price_history.csv      <- Auto banega
-├── price_history.png      <- Graph auto banega
-└── requirements.txt
+-├── book_price_watch.py
+-├── config.json
+-├── price_history.csv     
+-├── price_history.png     
+-└── requirements.txt
 
 REFERENCES:
 
