@@ -20,7 +20,9 @@ Other feathers:
 - auto scheduler
 - daily stock check
 
- - BookPriceWatch/
+
+project structure:
+- BookPriceWatch/
 -├── book_price_watch.py
 -├── config.json
 -├── price_history.csv     
