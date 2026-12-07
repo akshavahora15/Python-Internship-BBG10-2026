@@ -1,0 +1,9 @@
+{
+  "book_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+  "book_title": "A Light in the Attic",
+  "target_price": 45.00,
+  "original_price": 51.77,
+  "currency": "£",
+  "csv_file": "price_history.csv",
+  "graph_file": "price_history.png"
+}
