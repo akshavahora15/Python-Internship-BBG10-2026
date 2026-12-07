@@ -1,0 +1,9 @@
+1. Explain in your own words
+
+
+a) Difference between return and yield:
+A normal function with return gives one value and then ends completely. A generator function with yield pauses at each value, remembers where it stopped, and continues from there when called again.
+
+
+b) Why are generators more memory-efficient than lists?
+A list stores all values in memory at once. A generator creates only one value at a time, so it uses very little memory even for very large data.
