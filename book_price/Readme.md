@@ -20,6 +20,13 @@ Other feathers:
 - auto scheduler
 - daily stock check
 
+ - BookPriceWatch/
+├── book_price_watch.py
+├── config.json
+├── price_history.csv      <- Auto banega
+├── price_history.png      <- Graph auto banega
+└── requirements.txt
+
 REFERENCES:
 
 - YouTube - Amazon Price Scraper and Auto Mailer Python App.
