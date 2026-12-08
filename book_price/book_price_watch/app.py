@@ -1,7 +1,7 @@
 from flask import Flask, render_template_string, redirect
 import json, csv, os
 import threading
-import main as bpw  # tumhara main code
+import main as bpw 
 
 app = Flask(__name__)
 
