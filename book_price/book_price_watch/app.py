@@ -92,7 +92,6 @@ def scheduler():
     global scheduler_on
     if not scheduler_on:
         scheduler_on = True
-        # Background me chalega, browser band nahi hoga
         t = threading.Thread(target=bpw.start_scheduler, daemon=True)
         t.start()
     return redirect("/")
